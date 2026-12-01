@@ -1,0 +1,21 @@
+{
+  "tag_name": "v2.0.0-beta.2",
+  "name": "Mclash 2.0.0-beta.2",
+  "body": "Mclash 2.0.0-beta.2",
+  "prerelease": true,
+  "published_at": "2026-12-01T22:38:43.5701681Z",
+  "assets": [
+    {
+      "name": "Mclash-2.0.0-beta.2-windows-amd64-setup.exe",
+      "browser_download_url": "https://gitee.com/wxbns/Mclash/releases/download/v2.0.0-beta.2/Mclash-2.0.0-beta.2-windows-amd64-setup.exe",
+      "size": 28888684,
+      "sha256": "786d8618a448cb5f222b71a6ea76b9c8707816807f69ec988338d1f1dc4157d4"
+    },
+    {
+      "name": "SHA256SUMS",
+      "browser_download_url": "https://gitee.com/wxbns/Mclash/releases/download/v2.0.0-beta.2/SHA256SUMS",
+      "size": 111,
+      "sha256": "ae4635842a439bbcf9aeeb3bf6b97c5527c42213ad9b4da15f192dfe0dca4fbb"
+    }
+  ]
+}
