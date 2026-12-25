@@ -1,21 +1,21 @@
 {
-    "tag_name":  "v2.0.0-beta.4",
-    "name":  "Mclash 2.0.0-beta.4",
-    "body":  "Mclash 2.0.0-beta.4",
-    "prerelease":  true,
-    "published_at":  "2026-12-11T12:04:00.0000000Z",
-    "assets":  [
-                   {
-                       "name":  "Mclash-2.0.0-beta.4-windows-amd64-setup.exe",
-                       "browser_download_url":  "https://gitee.com/wxbns/Mclash/releases/download/v2.0.0-beta.4/Mclash-2.0.0-beta.4-windows-amd64-setup.exe",
-                       "size":  29501098,
-                       "sha256":  "3f81c6f873f468e9f28aa69971453483a96e550c09a138cff698e17b94a49875"
-                   },
-                   {
-                       "name":  "SHA256SUMS",
-                       "browser_download_url":  "https://gitee.com/wxbns/Mclash/releases/download/v2.0.0-beta.4/SHA256SUMS",
-                       "size":  110,
-                       "sha256":  "fd994d8cf23a3fb1eda68cd2e02170c7821cfab296a3a42c6c27832daf24e784"
-                   }
-               ]
+  "tag_name": "v2.0.0-beta.6",
+  "name": "Mclash 2.0.0-beta.6",
+  "body": "Mclash 2.0.0-beta.6",
+  "prerelease": true,
+  "published_at": "2026-12-25T20:24:10.0907530Z",
+  "assets": [
+    {
+      "name": "MClash-2.0.0-beta.6-windows-amd64-setup.exe",
+      "browser_download_url": "https://gitee.com/wxbns/Mclash/releases/download/v2.0.0-beta.6/MClash-2.0.0-beta.6-windows-amd64-setup.exe",
+      "size": 29591405,
+      "sha256": "f75fdc1c64e0a06a746634dc6dc99a2b5546c7a74f0ac6df10900077dc218d34"
+    },
+    {
+      "name": "SHA256SUMS",
+      "browser_download_url": "https://gitee.com/wxbns/Mclash/releases/download/v2.0.0-beta.6/SHA256SUMS",
+      "size": 111,
+      "sha256": "d98e2307a811371207b29d83bc5e9c122e1fca7345eb5f838258182b4c5fc2ab"
+    }
+  ]
 }
