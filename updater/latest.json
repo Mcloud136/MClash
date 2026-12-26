@@ -1,21 +1,21 @@
 {
-  "tag_name": "v2.0.0-beta.6",
-  "name": "Mclash 2.0.0-beta.6",
-  "body": "Mclash 2.0.0-beta.6",
+  "tag_name": "v2.0.0-beta.7",
+  "name": "Mclash 2.0.0-beta.7",
+  "body": "Mclash 2.0.0-beta.7",
   "prerelease": true,
-  "published_at": "2026-12-25T20:24:10.0907530Z",
+  "published_at": "2026-12-26T01:10:02.0000000Z",
   "assets": [
     {
-      "name": "MClash-2.0.0-beta.6-windows-amd64-setup.exe",
-      "browser_download_url": "https://gitee.com/wxbns/Mclash/releases/download/v2.0.0-beta.6/MClash-2.0.0-beta.6-windows-amd64-setup.exe",
-      "size": 29591405,
-      "sha256": "f75fdc1c64e0a06a746634dc6dc99a2b5546c7a74f0ac6df10900077dc218d34"
+      "name": "MClash-2.0.0-beta.7-windows-amd64-setup.exe",
+      "browser_download_url": "https://gitee.com/wxbns/Mclash/releases/download/v2.0.0-beta.7/MClash-2.0.0-beta.7-windows-amd64-setup.exe",
+      "size": 29590968,
+      "sha256": "eea5f4c9fade3c11ccdf97b521bd19d0aaf0392aaf3720eb37b6051b493a23c8"
     },
     {
       "name": "SHA256SUMS",
-      "browser_download_url": "https://gitee.com/wxbns/Mclash/releases/download/v2.0.0-beta.6/SHA256SUMS",
-      "size": 111,
-      "sha256": "d98e2307a811371207b29d83bc5e9c122e1fca7345eb5f838258182b4c5fc2ab"
+      "browser_download_url": "https://gitee.com/wxbns/Mclash/releases/download/v2.0.0-beta.7/SHA256SUMS",
+      "size": 110,
+      "sha256": "2789307d33731ffc9fa9dd03174b4394da57866742903bab3037818e39b9a9d3"
     }
   ]
 }
